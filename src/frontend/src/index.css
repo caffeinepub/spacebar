@@ -1,0 +1,63 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0rem;
+    /* SPACEBAR palette – light mode */
+    --background: 0.959 0.012 80; /* #F4F1EA warm off-white */
+    --foreground: 0.14 0 0; /* #1E1E1E near-black */
+    --card: 0.91 0.018 75; /* #E8E0D5 beige */
+    --card-foreground: 0.14 0 0;
+    --popover: 1 0 0;
+    --popover-foreground: 0.14 0 0;
+    --primary: 0.4 0.08 50; /* #6A4A2F espresso */
+    --primary-foreground: 0.96 0.004 90; /* #F2F2EF */
+    --secondary: 0.91 0.018 75; /* beige */
+    --secondary-foreground: 0.14 0 0;
+    --muted: 0.91 0.018 75;
+    --muted-foreground: 0.47 0 0; /* #6B6B6B */
+    --accent: 0.4 0.08 50;
+    --accent-foreground: 0.96 0.004 90;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.82 0.01 75; /* #CFCAC2 */
+    --input: 0.82 0.01 75;
+    --ring: 0.4 0.08 50;
+    --chart-1: 0.646 0.222 41.116;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+    --sidebar: 0.959 0.012 80;
+    --sidebar-foreground: 0.14 0 0;
+    --sidebar-primary: 0.4 0.08 50;
+    --sidebar-primary-foreground: 0.96 0.004 90;
+    --sidebar-accent: 0.91 0.018 75;
+    --sidebar-accent-foreground: 0.14 0 0;
+    --sidebar-border: 0.82 0.01 75;
+    --sidebar-ring: 0.4 0.08 50;
+
+    /* custom tokens */
+    --charcoal: 0.22 0.005 240;
+    --charcoal-fg: 0.96 0.004 90;
+    --espresso: 0.4 0.08 50;
+    --beige-cta: 0.91 0.022 75;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", sans-serif;
+  }
+}
